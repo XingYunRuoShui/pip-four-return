@@ -1,0 +1,89 @@
+{
+  "project": "弹芯 04 / PIP 04",
+  "purpose": "单件商业广告试做",
+  "version": "5.2.4 LTS",
+  "editable_source": "01_project/Pip04.blend",
+  "frame_range": [
+    1,
+    240
+  ],
+  "frame_rate": 24,
+  "duration_seconds": 10,
+  "pixel_size": [
+    1920,
+    1080
+  ],
+  "render": {
+    "engine": "Cycles",
+    "samples": 36,
+    "denoise": "OptiX",
+    "color": "AgX - Medium High Contrast",
+    "motion_shutter": 0.3,
+    "format": "PNG RGB 16 bit",
+    "sequence": "04_render/shot01/pip_%04d.png",
+    "count": 240
+  },
+  "master": "07_output/Pip04.mp4",
+  "preview": "08_preview/preview.mp4",
+  "audio": "06_audio/Pip04_Foley.wav",
+  "audio_type": "自制无音乐机械拟音，48 kHz 立体声",
+  "camera": "Camera 01 / 58 mm，跟踪 Look here，单镜头。",
+  "animation": "带动画的相机和目标、四颗按键的单轴阻尼弹簧仿真、关键帧装配。仿真已逐帧烘焙到原生变换和形态键。",
+  "assets": "无外部模型、图像、HDRI、渲染字体、骨骼库或第三方素材。材质在工程内生成。",
+  "dependencies": "无需插件。Blender 可独立编辑。复建用脚本另外依赖 Python、NumPy、SciPy 和 FFmpeg。",
+  "post": "05_edit/mux.py，FFmpeg 封装，未使用其他后期。",
+  "provenance": "KiteframeStudio 使用 Codex、Blender 与程序化音效制作。工具及材料见 RIGHTS.md。",
+  "rights": "RIGHTS.md",
+  "checks": {
+    "version": "5.2.4 LTS",
+    "controller_count": 14,
+    "max_offset_mm": 0.0,
+    "max_rotation_rad": 0.0,
+    "external_libraries": 0,
+    "unpacked_textures": [],
+    "number_of_shape_key_springs": 4,
+    "camera_animation": true,
+    "fps": 24,
+    "frames": [
+      1,
+      240
+    ],
+    "render_dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "master_streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "10.000000",
+      "nb_frames": "240"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "10.000000",
+      "nb_frames": "470"
+    }
+  ],
+  "bill_of_materials": "02_assets/BOM.csv",
+  "files": "FILES.csv",
+  "terms": "DELIVERY.md",
+  "bake": {
+    "cache": "03_cache/contacts.csv",
+    "solver": "03_cache/bake_contacts.py",
+    "parameters": "03_cache/contact_config.json",
+    "tracks": 4,
+    "samples": 960,
+    "rate_per_second": 480,
+    "baked_to_blend": true
+  }
+}

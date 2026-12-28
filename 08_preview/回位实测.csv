@@ -1,0 +1,15 @@
+﻿控制器,119相对52帧的抬升量 mm,179相对52帧的位置偏差 mm,179相对52帧的方向偏差 rad
+Key 1 · button,22.89,0.0,0.0
+Key 1 · spring contact,8.919,0.0,0.0
+Key 2 · button,34.02,0.0,0.0
+Key 2 · spring contact,13.268,0.0,0.0
+Key 3 · button,27.51,0.0,0.0
+Key 3 · spring contact,10.746,0.0,0.0
+Key 4 · button,16.17,0.0,0.0
+Key 4 · spring contact,6.345,0.0,0.0
+Left · Lift 01 / collar,9.24,0.0,0.0
+Left · Lift 02 / shaft,20.475,0.0,0.0
+Left · Lift 03 / thumb pad,32.928,0.0,0.0
+Right · Lift 01 / collar,5.838,0.0,0.0
+Right · Lift 02 / shaft,10.458,0.0,0.0
+Right · Lift 03 / thumb pad,19.551,0.0,0.0

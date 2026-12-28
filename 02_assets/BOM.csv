@@ -1,0 +1,6 @@
+﻿资产,作者与来源,可核对证据,外部依赖或署名
+手柄外壳、摇杆、按键和标识,KiteframeStudio，Codex 辅助原创,01_project/construct.py 及主工程原生结构,无
+材质、摄影棚、灯光与运动,KiteframeStudio，程序材质与关键帧,主工程 01 至 08 集合、材质节点和时间轴,无
+触点、弹簧、气流拟音,KiteframeStudio，程序合成,06_audio/synthesize.py 和 WAV,无第三方采样
+成片与预览,以上自制工程渲染、FFmpeg 封装,04_render 帧序列、05_edit/mux.py,无外部画面或音轨
+第三方素材,没有使用,无第三方资产许可文件需要随附,无
