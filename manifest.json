@@ -84,6 +84,13 @@
     "tracks": 4,
     "samples": 960,
     "rate_per_second": 480,
-    "baked_to_blend": true
-  }
+    "baked_to_blend": true,
+    "read_motion": "03_cache/read_guides.py",
+    "guide_and_baked_values": "03_cache/guides.csv",
+    "offline_check": "python 03_cache/offline.py",
+    "offline_requires": "Python 3.9+ standard library",
+    "opened_in": "08_preview/build.json"
+  },
+  "release_notes": "https://www.blender.org/releases/5-2/",
+  "release_directory": "https://download.blender.org/release/Blender5.2/"
 }

@@ -1,0 +1,16 @@
+{
+  "application": "5.2.4 LTS",
+  "release_branch": "blender-v5.2-release",
+  "build_day": "2026-11-10",
+  "engine": "CYCLES",
+  "project_file_version": [
+    5,
+    2,
+    45
+  ],
+  "fps": 24.0,
+  "nrows": 960,
+  "unit_scale_m": 0.020999999716877937,
+  "official_versions": "https://www.blender.org/releases/5-2/",
+  "official_files": "https://download.blender.org/release/Blender5.2/"
+}
