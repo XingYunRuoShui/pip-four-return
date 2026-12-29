@@ -14,3 +14,9 @@
 6. 本件按成片 10 秒 × 25 元/秒计，合计 250 元。以平台确认的美元订单结算，平台费用按订单规则计算。交客户实际审阅，以客户答复为验收依据。
 
 [工程清单](manifest.json)　·　[分镜表](shotlist.csv)　·　[来源与授权说明](RIGHTS.md)　·　[文件范围](DELIVERY.md)
+
+## 版本与离线验证
+
+制作和复开均为 Blender **5.2.4 LTS**，2026 年 11 月 10 日构建。可查 [Blender Foundation 5.2 LTS 版本列表](https://www.blender.org/releases/5-2/) 中的 5.2.4 和 [官方版本归档](https://download.blender.org/release/Blender5.2/)。[本工程读取记录](08_preview/build.json) 里的 project_file_version 是文件内部格式编号，应用版本看 application。
+
+[03_cache/offline.py](03_cache/offline.py) 可以不启动 Blender 独立验证四个弹簧。解压后在本目录运行 `python 03_cache/offline.py`。只用 Python 标准库，以从工程读出的支座和键帽为输入，逐步计算并比较实际烘焙变换、形态键和采样表。关键数字、依赖及可选的重新取数方式见 [缓存说明](03_cache/README.md)。

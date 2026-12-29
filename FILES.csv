@@ -6,7 +6,10 @@
 03_cache/bake_contacts.py,4759
 03_cache/contact_config.json,725
 03_cache/contacts.csv,28860
-03_cache/README.md,1690
+03_cache/guides.csv,81978
+03_cache/offline.py,3123
+03_cache/read_guides.py,1510
+03_cache/README.md,3210
 04_render/shot01/pip_0001.png,7832911
 04_render/shot01/pip_0002.png,7816865
 04_render/shot01/pip_0003.png,7746340
@@ -252,6 +255,7 @@
 06_audio/Pip04_Foley.wav,1920044
 06_audio/synthesize.py,2798
 07_output/Pip04.mp4,6331561
+08_preview/build.json,403
 08_preview/compare-052-119-179.jpg,82621
 08_preview/ends-001-120-240.jpg,87862
 08_preview/exploded-119.jpg,49700
@@ -261,7 +265,7 @@
 08_preview/回位实测.csv,643
 08_preview/检查结果.json,337
 DELIVERY.md,740
-manifest.json,2649
-README.md,2499
+manifest.json,3039
+README.md,3304
 RIGHTS.md,1542
 shotlist.csv,175
